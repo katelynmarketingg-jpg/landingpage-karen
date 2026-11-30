@@ -4,28 +4,10 @@ import WaButton from './WaButton'
 
 const areas = [
   {
-    nome: 'Inquéritos policiais e intimações',
-    titulo: 'Recebeu uma intimação para comparecer à delegacia?',
-    texto: 'Antes de prestar esclarecimentos, é importante compreender em que condição você está sendo chamado, quais são os seus direitos e o que pode acontecer a partir daquele momento. A orientação jurídica permite avaliar os procedimentos da investigação e definir a melhor conduta.',
-    msg: 'intimacao',
-  },
-  {
     nome: 'Crimes de trânsito',
     titulo: 'Uma abordagem de trânsito se transformou em uma ocorrência policial?',
     texto: 'Atuação em situações envolvendo embriaguez ao volante, acidentes de trânsito, lesões corporais e outros delitos previstos no Código de Trânsito Brasileiro, com análise das circunstâncias e dos elementos de prova.',
     msg: 'transito',
-  },
-  {
-    nome: 'Crimes relacionados a drogas',
-    titulo: 'Foi abordado ou acusado de envolvimento com drogas?',
-    texto: 'As circunstâncias da abordagem, a quantidade de substâncias e os demais elementos da investigação precisam ser analisados individualmente para a construção da defesa.',
-    msg: 'geral',
-  },
-  {
-    nome: 'Tribunal do Júri',
-    titulo: 'Uma acusação que envolve a vida exige uma defesa construída nos detalhes.',
-    texto: 'Atuação em crimes dolosos contra a vida, desde as primeiras etapas da investigação até o julgamento perante o Tribunal do Júri, com preparo técnico e atenção a cada elemento do processo.',
-    msg: 'geral',
   },
   {
     nome: 'Crimes patrimoniais',

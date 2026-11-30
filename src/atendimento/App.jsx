@@ -1,7 +1,7 @@
 import Header from './Header'
 import Hero from './Hero'
 import Situations from './Situations'
-import Flagrante from './Flagrante'
+import Assuntos from './Assuntos'
 import MariaDaPenha from './MariaDaPenha'
 import PracticeAreas from './PracticeAreas'
 import HowItWorks from './HowItWorks'
@@ -22,7 +22,7 @@ export default function App() {
       <main>
         <Hero />
         <Situations />
-        <Flagrante />
+        <Assuntos />
         <MariaDaPenha />
         <PracticeAreas />
         <HowItWorks />

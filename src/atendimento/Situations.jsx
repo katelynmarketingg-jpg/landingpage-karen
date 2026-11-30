@@ -2,15 +2,15 @@ import { motion } from 'framer-motion'
 
 const situacoes = [
   { t: 'Um familiar foi preso.', d: 'Prisões em flagrante e audiências de custódia.', href: '#flagrante' },
-  { t: 'Preciso comparecer à delegacia.', d: 'Intimações, depoimentos e interrogatórios.', href: '#atuacao' },
+  { t: 'Preciso comparecer à delegacia.', d: 'Intimações, depoimentos e interrogatórios.', href: '#intimacao' },
   { t: 'Recebi uma medida protetiva.', d: 'Orientação e atuação na Lei Maria da Penha.', href: '#maria-penha' },
   { t: 'Enfrento uma situação de violência doméstica.', d: 'Orientação jurídica e medidas de proteção.', href: '#maria-penha' },
-  { t: 'Descobri que estou sendo investigado.', d: 'Inquéritos policiais e investigações criminais.', href: '#atuacao' },
+  { t: 'Descobri que estou sendo investigado.', d: 'Inquéritos policiais e investigações criminais.', href: '#intimacao' },
   { t: 'Fui abordado em uma blitz.', d: 'Crimes de trânsito e embriaguez ao volante.', href: '#atuacao' },
   { t: 'Estou respondendo a um processo criminal.', d: 'Defesa técnica e acompanhamento processual.', href: '#atuacao' },
   { t: 'Um familiar está cumprindo pena.', d: 'Execução penal e análise de direitos.', href: '#atuacao' },
-  { t: 'Fui acusado de envolvimento com drogas.', d: 'Análise da abordagem e construção da defesa.', href: '#atuacao' },
-  { t: 'Vou a júri por um crime contra a vida.', d: 'Defesa no Tribunal do Júri, em todas as fases.', href: '#atuacao' },
+  { t: 'Fui acusado de envolvimento com drogas.', d: 'Análise da abordagem e construção da defesa.', href: '#drogas' },
+  { t: 'Vou a júri por um crime contra a vida.', d: 'Defesa no Tribunal do Júri, em todas as fases.', href: '#juri' },
   { t: 'Fui acusado de furto, roubo ou estelionato.', d: 'Crimes patrimoniais e análise das provas.', href: '#atuacao' },
   { t: 'Uma discussão na internet virou caso criminal.', d: 'Crimes contra a honra e crimes digitais.', href: '#atuacao' },
 ]
