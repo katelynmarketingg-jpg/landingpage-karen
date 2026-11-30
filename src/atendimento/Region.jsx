@@ -27,7 +27,7 @@ export default function Region() {
             </motion.h2>
 
             <motion.p {...rev(0.1)} className="font-sans font-light text-ink/55 text-[0.95rem] leading-[1.9] mb-8">
-              Com escritório em Tramandaí/RS, nossa atuação é direcionada ao acompanhamento de situações criminais, desde os primeiros procedimentos policiais até as diferentes etapas do processo. Durante a temporada de verão, há um aumento significativo na circulação de pessoas pelo Litoral Norte — inclusive de outras cidades e estados.
+              Com escritório em Tramandaí/RS, nossa atuação é direcionada ao acompanhamento de situações criminais, desde os primeiros procedimentos policiais até as diferentes etapas do processo.
             </motion.p>
 
             <motion.div {...rev(0.15)} className="mb-9">

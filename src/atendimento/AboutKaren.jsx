@@ -25,7 +25,7 @@ const formacao = [
 
 export default function AboutKaren() {
   return (
-    <section id="sobre" className="bg-ink overflow-hidden">
+    <section id="sobre" className="bg-paper overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 lg:px-14 py-24 lg:py-36">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
 
@@ -37,56 +37,56 @@ export default function AboutKaren() {
             transition={{ duration: 1, ease: [0.25, 0.46, 0.45, 0.94] }}
             className="relative order-2 lg:order-1"
           >
-            <div className="relative aspect-[3/4] overflow-hidden bg-ink-mid">
+            <div className="relative aspect-[3/4] overflow-hidden bg-ink/5">
               <img
-                src="/images/karen-desk.jpg"
+                src="/images/karen-sobre.jpg"
                 alt="Dra. Karen do Nascimento, fundadora do escritório"
                 className="absolute inset-0 w-full h-full object-cover object-top"
                 loading="lazy"
                 onError={(e) => { e.target.style.display = 'none' }}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-ink/70 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-ink/55 via-transparent to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 px-6 py-5">
                 <span className="block font-sans font-semibold text-white text-[0.9rem] tracking-wide">Dra. Karen do Nascimento</span>
-                <span className="block label text-white/40 mt-1">Fundadora · Advogada Criminal</span>
+                <span className="block label text-white/55 mt-1">Fundadora · Advogada Criminal</span>
               </div>
             </div>
-            <div className="absolute -top-4 -left-4 w-full h-full border border-white/10 pointer-events-none -z-10" />
+            <div className="absolute -top-4 -left-4 w-full h-full border border-ink/10 pointer-events-none -z-10" />
           </motion.div>
 
           {/* Texto */}
           <div className="order-1 lg:order-2">
             <motion.div {...rev(0)} className="flex items-center gap-3 mb-8">
-              <span className="w-8 h-px bg-white/20 flex-shrink-0" />
-              <span className="label text-white/35">Sobre Karen</span>
+              <span className="w-8 h-px bg-ink/25 flex-shrink-0" />
+              <span className="label text-stone">Sobre Karen</span>
             </motion.div>
 
-            <motion.h2 {...rev(0.1)} className="font-display font-black text-[clamp(1.6rem,3.2vw,2.4rem)] leading-[1.1] tracking-tight text-white mb-8">
+            <motion.h2 {...rev(0.1)} className="font-display font-black text-[clamp(1.6rem,3.2vw,2.4rem)] leading-[1.1] tracking-tight text-ink mb-8">
               Uma advocacia que compreende a responsabilidade de defender.
             </motion.h2>
 
             <div className="space-y-5 mb-10">
               {paragrafos.map((p, i) => (
-                <motion.p key={i} {...rev(0.15 + i * 0.05)} className="font-sans font-light text-white/55 text-[0.92rem] leading-[1.9]">
+                <motion.p key={i} {...rev(0.15 + i * 0.05)} className="font-sans font-light text-ink/65 text-[0.92rem] leading-[1.9]">
                   {p}
                 </motion.p>
               ))}
             </div>
 
-            <motion.div {...rev(0.3)} className="border-t border-white/10 pt-8 mb-10">
-              <h3 className="label text-white/35 mb-5">Formação &amp; atuação</h3>
+            <motion.div {...rev(0.3)} className="border-t border-ink/10 pt-8 mb-10">
+              <h3 className="label text-ink/40 mb-5">Formação &amp; atuação</h3>
               <ul className="space-y-3">
                 {formacao.map(f => (
                   <li key={f} className="flex items-start gap-3">
-                    <span className="mt-2 w-1 h-1 rotate-45 bg-white/40 flex-shrink-0" />
-                    <span className="font-sans font-light text-white/60 text-[0.86rem] leading-snug">{f}</span>
+                    <span className="mt-2 w-1 h-1 rotate-45 bg-ink/40 flex-shrink-0" />
+                    <span className="font-sans font-light text-ink/70 text-[0.86rem] leading-snug">{f}</span>
                   </li>
                 ))}
               </ul>
             </motion.div>
 
             <motion.div {...rev(0.4)}>
-              <WaButton message="geral" track="whatsapp_sobre" variant="primary" showArrow>
+              <WaButton message="geral" track="whatsapp_sobre" variant="ink" showArrow>
                 Falar com Karen do Nascimento
               </WaButton>
             </motion.div>

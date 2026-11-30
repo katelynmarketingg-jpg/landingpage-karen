@@ -3,7 +3,7 @@ import WaButton from './WaButton'
 
 export default function CTASection() {
   return (
-    <section id="encerramento" className="relative flex items-center justify-center overflow-hidden">
+    <section id="encerramento" className="relative min-h-screen flex items-end justify-center overflow-hidden">
 
       {/* Foto de fundo */}
       <div className="absolute inset-0">
@@ -18,7 +18,7 @@ export default function CTASection() {
         />
       </div>
       <div className="absolute inset-0 bg-ink-mid -z-10" />
-      <div className="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/85 to-ink/70" />
+      <div className="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/80 to-ink/45" />
 
       <div className="relative z-10 w-full max-w-4xl mx-auto px-6 lg:px-14 py-28 lg:py-36 text-center">
         <motion.div
