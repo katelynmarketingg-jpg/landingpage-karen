@@ -22,6 +22,7 @@ export default function SubjectBlock({
   waMessage = 'geral',
   waTrack = 'whatsapp_assunto',
   dark = false,
+  flip = false,
 }) {
   const t = {
     section: dark ? 'bg-ink' : 'bg-paper',
@@ -39,7 +40,7 @@ export default function SubjectBlock({
       <div className="max-w-7xl mx-auto px-6 lg:px-14 grid lg:grid-cols-2 gap-10 lg:gap-20 items-center">
 
         {/* Texto */}
-        <div>
+        <div className={flip ? 'lg:order-2' : ''}>
           <motion.div {...rev(0)} className="flex items-center gap-3 mb-6">
             <span className={`w-8 h-px ${t.rule}`} />
             <span className={`label ${t.tag}`}>{tag}</span>
@@ -58,7 +59,15 @@ export default function SubjectBlock({
         </div>
 
         {/* Destaques */}
-        <motion.div {...rev(0.2)} className={`${dark ? 'lg:border-l lg:border-white/10' : 'lg:border-l lg:border-ink/10'} lg:pl-16`}>
+        <motion.div
+          {...rev(0.2)}
+          className={[
+            flip ? 'lg:order-1' : '',
+            dark ? (flip ? 'lg:border-r lg:border-white/10' : 'lg:border-l lg:border-white/10')
+                 : (flip ? 'lg:border-r lg:border-ink/10' : 'lg:border-l lg:border-ink/10'),
+            flip ? 'lg:pr-16' : 'lg:pl-16',
+          ].join(' ')}
+        >
           <h3 className={`label ${t.listTitle} mb-6`}>Como podemos atuar</h3>
           <ul className="space-y-4">
             {bullets.map((b) => (

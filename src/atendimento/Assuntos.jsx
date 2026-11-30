@@ -71,8 +71,8 @@ const assuntos = [
 export default function Assuntos() {
   return (
     <>
-      {assuntos.map((a) => (
-        <SubjectBlock key={a.id} {...a} />
+      {assuntos.map((a, i) => (
+        <SubjectBlock key={a.id} {...a} flip={i % 2 === 1} />
       ))}
     </>
   )
