@@ -5,8 +5,8 @@ export default function Hero() {
   return (
     <section id="inicio" className="relative min-h-screen flex bg-ink overflow-hidden">
 
-      {/* ── LEFT: Conteúdo ── */}
-      <div className="relative z-10 w-full lg:w-[54%] flex flex-col justify-end lg:justify-center px-6 lg:px-14 pb-16 pt-32 lg:py-0">
+      {/* ── BLOCO 1 — Conteúdo (metade esquerda) ── */}
+      <div className="relative z-10 w-full lg:w-1/2 flex flex-col justify-end lg:justify-center px-6 lg:px-14 pb-16 pt-32 lg:py-0">
 
         {/* Overline */}
         <motion.div
@@ -24,7 +24,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.45, ease: [0.25, 0.46, 0.45, 0.94] }}
-          className="font-display text-[clamp(2rem,4.4vw,3.4rem)] leading-[1.05] tracking-tight text-white mb-6 max-w-[16ch]"
+          className="font-display text-[clamp(2rem,4vw,3.2rem)] leading-[1.06] tracking-tight text-white mb-6 max-w-[15ch]"
         >
           <span className="font-light">Quando a sua liberdade está em questão, </span>
           <span className="font-black">cada decisão importa.</span>
@@ -35,7 +35,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
-          className="font-sans font-light text-white/55 text-[0.98rem] leading-[1.85] max-w-[480px] mb-10"
+          className="font-sans font-light text-white/55 text-[0.98rem] leading-[1.85] max-w-[460px] mb-10"
         >
           Atuação em prisões em flagrante, Lei Maria da Penha, investigações policiais e processos criminais, desde os primeiros momentos.
         </motion.p>
@@ -74,34 +74,36 @@ export default function Hero() {
         </motion.div>
       </div>
 
-      {/* ── RIGHT: Foto (desktop) ── */}
+      {/* ── BLOCO 2 — Foto (metade direita, desktop) ── */}
       <motion.div
         initial={{ opacity: 0, x: 40 }}
         animate={{ opacity: 1, x: 0 }}
         transition={{ duration: 1.2, delay: 0.2, ease: [0.25, 0.46, 0.45, 0.94] }}
-        className="hidden lg:block absolute right-0 top-0 bottom-0 w-[50%]"
+        className="hidden lg:block absolute right-0 top-0 bottom-0 w-1/2"
       >
         <img
-          src="/images/karen-hero.jpg"
+          src="/images/karen-editorial.jpg"
           alt="Dra. Karen do Nascimento, advogada criminalista em Tramandaí/RS"
-          className="absolute inset-0 w-full h-full object-cover object-center"
+          className="absolute inset-0 w-full h-full object-cover"
+          style={{ objectPosition: '50% 30%' }}
           fetchpriority="high"
           onError={(e) => { e.target.style.display = 'none' }}
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/35 to-transparent" />
-        <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-ink/60 to-transparent" />
+        {/* costura suave entre os dois blocos */}
+        <div className="absolute inset-y-0 left-0 w-[22%] bg-gradient-to-r from-ink to-transparent" />
       </motion.div>
 
       {/* Mobile: foto de fundo */}
       <div className="lg:hidden absolute inset-0 -z-0">
         <img
-          src="/images/karen-hero.jpg"
+          src="/images/karen-editorial.jpg"
           alt=""
           aria-hidden="true"
-          className="absolute inset-0 w-full h-full object-cover object-top"
+          className="absolute inset-0 w-full h-full object-cover"
+          style={{ objectPosition: '50% 25%' }}
           onError={(e) => { e.target.style.display = 'none' }}
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/75 to-ink/45" />
+        <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/80 to-ink/45" />
       </div>
     </section>
   )
