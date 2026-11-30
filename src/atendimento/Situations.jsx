@@ -9,6 +9,10 @@ const situacoes = [
   { t: 'Fui abordado em uma blitz.', d: 'Crimes de trânsito e embriaguez ao volante.', href: '#atuacao' },
   { t: 'Estou respondendo a um processo criminal.', d: 'Defesa técnica e acompanhamento processual.', href: '#atuacao' },
   { t: 'Um familiar está cumprindo pena.', d: 'Execução penal e análise de direitos.', href: '#atuacao' },
+  { t: 'Fui acusado de envolvimento com drogas.', d: 'Análise da abordagem e construção da defesa.', href: '#atuacao' },
+  { t: 'Vou a júri por um crime contra a vida.', d: 'Defesa no Tribunal do Júri, em todas as fases.', href: '#atuacao' },
+  { t: 'Fui acusado de furto, roubo ou estelionato.', d: 'Crimes patrimoniais e análise das provas.', href: '#atuacao' },
+  { t: 'Uma discussão na internet virou caso criminal.', d: 'Crimes contra a honra e crimes digitais.', href: '#atuacao' },
 ]
 
 const Arrow = () => (
@@ -59,7 +63,7 @@ export default function Situations() {
               transition={{ duration: 0.5, delay: (i % 4) * 0.06 }}
               className="group border-b border-r border-ink/8 p-6 lg:p-8 flex flex-col gap-3 min-h-[160px] hover:bg-[#ECECEC] transition-colors duration-300"
             >
-              <h3 className="font-sans font-bold text-ink/85 text-[0.95rem] leading-snug group-hover:text-ink transition-colors duration-300">
+              <h3 className="font-sans font-bold text-ink/85 text-[1.05rem] leading-snug group-hover:text-ink transition-colors duration-300">
                 {s.t}
               </h3>
               <p className="font-sans font-light text-stone text-[0.8rem] leading-[1.7] flex-1">
