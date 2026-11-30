@@ -26,7 +26,7 @@ export default function Hero() {
           transition={{ duration: 0.9, delay: 0.45, ease: [0.25, 0.46, 0.45, 0.94] }}
           className="font-display text-[clamp(2rem,4.4vw,3.4rem)] leading-[1.05] tracking-tight text-white mb-6 max-w-[16ch]"
         >
-          <span className="font-light">Diante de uma situação criminal, </span>
+          <span className="font-light">Quando a sua liberdade está em questão, </span>
           <span className="font-black">cada decisão importa.</span>
         </motion.h1>
 
@@ -37,7 +37,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.6 }}
           className="font-sans font-light text-white/55 text-[0.98rem] leading-[1.85] max-w-[480px] mb-10"
         >
-          Atuação em prisões em flagrante, investigações, violência doméstica e processos criminais, com responsabilidade, estratégia e respeito às particularidades de cada situação.
+          Atuação em prisões em flagrante, Lei Maria da Penha, investigações policiais e processos criminais, desde os primeiros momentos.
         </motion.p>
 
         {/* CTA */}
