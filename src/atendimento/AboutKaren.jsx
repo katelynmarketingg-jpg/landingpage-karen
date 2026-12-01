@@ -15,14 +15,6 @@ const paragrafos = [
   'É assim que compreendo a advocacia criminal: uma profissão indispensável ao equilíbrio da Justiça.',
 ]
 
-// Dados reais confirmados a partir do conteúdo da Karen.
-const formacao = [
-  'Graduada em Direito pela Universidade de Caxias do Sul (UCS)',
-  'Mais de 20 anos de atuação em advocacia criminal',
-  'Atuação em delegacias, audiências de custódia, instrução e plenários do Tribunal do Júri',
-  'Sustentações orais perante os tribunais',
-]
-
 export default function AboutKaren() {
   return (
     <section id="sobre" className="bg-paper overflow-hidden">
@@ -73,19 +65,7 @@ export default function AboutKaren() {
               ))}
             </div>
 
-            <motion.div {...rev(0.3)} className="border-t border-ink/10 pt-8 mb-10">
-              <h3 className="label text-ink/40 mb-5">Formação &amp; atuação</h3>
-              <ul className="space-y-3">
-                {formacao.map(f => (
-                  <li key={f} className="flex items-start gap-3">
-                    <span className="mt-2 w-1 h-1 rotate-45 bg-ink/40 flex-shrink-0" />
-                    <span className="font-sans font-light text-ink/70 text-[0.86rem] leading-snug">{f}</span>
-                  </li>
-                ))}
-              </ul>
-            </motion.div>
-
-            <motion.div {...rev(0.4)}>
+            <motion.div {...rev(0.3)} className="border-t border-ink/10 pt-8">
               <WaButton message="geral" track="whatsapp_sobre" variant="ink" showArrow>
                 Falar com Karen do Nascimento
               </WaButton>
