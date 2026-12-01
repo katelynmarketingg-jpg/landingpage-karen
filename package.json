@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "cp index.template.html index.html && vite build && cp -R dist/. .",
+    "build": "cp index.template.html index.html && mkdir -p atendimento && cp atendimento.template.html atendimento/index.html && vite build && cp -R dist/. .",
     "preview": "vite preview"
   },
   "dependencies": {

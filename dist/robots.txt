@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://knadvocaciacriminal.com.br/sitemap.xml
