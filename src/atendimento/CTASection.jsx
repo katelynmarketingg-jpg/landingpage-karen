@@ -3,22 +3,10 @@ import WaButton from './WaButton'
 
 export default function CTASection() {
   return (
-    <section id="encerramento" className="relative min-h-screen flex items-end justify-center overflow-hidden">
+    <section id="encerramento" className="relative z-10 min-h-screen flex items-end justify-center overflow-hidden">
 
-      {/* Foto de fundo */}
-      <div className="absolute inset-0">
-        <img
-          src="/images/karen-editorial.jpg"
-          alt=""
-          aria-hidden="true"
-          className="w-full h-full object-cover"
-          style={{ objectPosition: 'right center' }}
-          loading="lazy"
-          onError={(e) => { e.target.style.display = 'none' }}
-        />
-      </div>
-      <div className="absolute inset-0 bg-ink-mid -z-10" />
-      <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/45 to-ink/30" />
+      {/* A foto vem do wrapper (contínua com o rodapé); aqui só o degradê de leitura */}
+      <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/40 to-ink/25" />
 
       <div className="relative z-10 w-full max-w-4xl mx-auto px-6 lg:px-14 py-28 lg:py-36 text-center">
         <motion.div

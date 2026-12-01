@@ -33,9 +33,25 @@ export default function App() {
         <FAQ />
         <Conteudo />
         <InstagramPrint />
-        <CTASection />
       </main>
-      <Footer />
+
+      {/* Foto contínua ao fundo do encerramento + rodapé */}
+      <div className="relative overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <img
+            src="/images/karen-editorial.jpg"
+            alt=""
+            aria-hidden="true"
+            className="w-full h-full object-cover"
+            style={{ objectPosition: '50% 16%' }}
+            loading="lazy"
+            onError={(e) => { e.target.style.display = 'none' }}
+          />
+          <div className="absolute inset-0 bg-ink/15" />
+        </div>
+        <CTASection />
+        <Footer />
+      </div>
       <WhatsAppFloat />
       <MobileWaBar />
     </div>
