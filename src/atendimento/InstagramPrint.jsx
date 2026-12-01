@@ -9,6 +9,13 @@ const IG = ({ className = 'w-4 h-4' }) => (
   </svg>
 )
 
+const posts = [
+  '/images/feed-1.jpg',
+  '/images/feed-2.jpg',
+  '/images/feed-3.jpg',
+  '/images/feed-4.jpg',
+]
+
 export default function InstagramPrint() {
   return (
     <section id="instagram" className="bg-paper-soft py-20 lg:py-28">
@@ -40,34 +47,32 @@ export default function InstagramPrint() {
           </motion.p>
         </div>
 
-        {/* Moldura do print do Instagram */}
+        {/* Grade do feed */}
         <motion.a
           href={INSTAGRAM}
           target="_blank"
           rel="noopener noreferrer"
           initial={{ opacity: 0, y: 22 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.9, ease: [0.25, 0.46, 0.45, 0.94] }}
-          className="group block max-w-4xl mx-auto"
+          className="group block"
+          aria-label={`Ver o perfil ${INSTAGRAM_HANDLE} no Instagram`}
         >
-          <div className="relative bg-white border border-ink/10 shadow-[0_30px_90px_-45px_rgba(0,0,0,0.45)] p-2 lg:p-3">
-            <div className="relative w-full overflow-hidden bg-paper" style={{ aspectRatio: '16 / 10' }}>
-              {/* Placeholder (aparece enquanto não houver o print) */}
-              <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 text-ink/25">
-                <IG className="w-10 h-10" />
-                <span className="label">Print do Instagram</span>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 lg:gap-3">
+            {posts.map((src, i) => (
+              <div key={i} className="relative overflow-hidden bg-ink/5" style={{ aspectRatio: '366 / 418' }}>
+                <img
+                  src={src}
+                  alt={`Publicação de ${INSTAGRAM_HANDLE} no Instagram`}
+                  className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  loading="lazy"
+                  onError={(e) => { e.target.style.display = 'none' }}
+                />
+                <div className="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors duration-300" />
               </div>
-              {/* Print (substitui o placeholder quando o arquivo existir) */}
-              <img
-                src="/images/instagram-print.jpg"
-                alt={`Perfil ${INSTAGRAM_HANDLE} no Instagram`}
-                className="absolute inset-0 w-full h-full object-cover object-top"
-                loading="lazy"
-                onError={(e) => { e.target.style.display = 'none' }}
-              />
-            </div>
+            ))}
           </div>
 
-          <div className="mt-8 flex justify-center">
+          <div className="mt-9 flex justify-center">
             <span className="inline-flex items-center gap-2.5 bg-ink group-hover:bg-ink-mid text-white font-sans font-semibold text-[9px] tracking-[0.28em] uppercase px-8 py-4 transition-colors duration-300">
               <IG />
               Ver no Instagram
