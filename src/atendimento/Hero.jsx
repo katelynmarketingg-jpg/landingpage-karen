@@ -23,7 +23,7 @@ export default function Hero() {
         <img
           src="/images/karen-editorial.jpg"
           alt="Dra. Karen do Nascimento, advogada criminalista em Tramandaí/RS"
-          className="absolute inset-0 w-full h-full object-cover [object-position:50%_100%] origin-bottom scale-[1.6] lg:scale-[1.12]"
+          className="absolute inset-0 w-full h-full object-cover [object-position:50%_100%] origin-bottom scale-[1.42] lg:scale-[1.12]"
           fetchpriority="high"
           onError={(e) => { e.target.style.display = 'none' }}
         />
@@ -35,7 +35,7 @@ export default function Hero() {
 
       {/* ── TELA 1 — frase completa à esquerda ── */}
       <div className="relative z-10 min-h-screen flex flex-col w-full px-6 lg:px-16 pt-32 pb-10">
-        <div className="flex-1 flex items-center">
+        <div className="flex-1 flex items-end lg:items-center">
           <div className="max-w-[34ch]">
             <motion.div
               initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }}
@@ -49,7 +49,7 @@ export default function Hero() {
             <motion.h1
               initial={{ opacity: 0, y: 26 }} animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.9, delay: 0.45, ease: [0.25, 0.46, 0.45, 0.94] }}
-              className="font-display text-white text-[clamp(1.6rem,2.8vw,2.5rem)] leading-[1.12] tracking-tight mb-7 max-w-[16ch] drop-shadow-[0_2px_18px_rgba(0,0,0,0.55)]"
+              className="font-display text-white text-[1.4rem] sm:text-[clamp(1.6rem,2.8vw,2.5rem)] leading-[1.12] tracking-tight mb-6 lg:mb-7 max-w-[16ch] drop-shadow-[0_2px_18px_rgba(0,0,0,0.55)]"
             >
               <span className="font-light">Quando a sua liberdade está em questão, </span>
               <span className="font-black">cada decisão importa.</span>
@@ -59,10 +59,10 @@ export default function Hero() {
             <motion.div
               initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.65 }}
-              className="flex items-center gap-3.5 mb-8"
+              className="flex items-center gap-3.5 mb-6 lg:mb-8"
             >
-              <span className="font-display font-black text-white text-[2.1rem] leading-none drop-shadow-[0_2px_14px_rgba(0,0,0,0.6)]">+20</span>
-              <span className="w-px h-9 bg-white/25" />
+              <span className="font-display font-black text-white text-[1.8rem] sm:text-[2.1rem] leading-none drop-shadow-[0_2px_14px_rgba(0,0,0,0.6)]">+20</span>
+              <span className="w-px h-8 lg:h-9 bg-white/25" />
               <span className="label text-white/70 leading-snug max-w-[13ch]">anos de experiência</span>
             </motion.div>
 
@@ -71,10 +71,10 @@ export default function Hero() {
               transition={{ duration: 0.8, delay: 0.8 }}
               className="flex flex-col sm:flex-row sm:flex-wrap gap-3"
             >
-              <WaButton message="geral" track="whatsapp_hero" variant="primary" showArrow className="whitespace-nowrap">
+              <WaButton message="geral" track="whatsapp_hero" variant="primary" showArrow className="whitespace-nowrap max-sm:py-3">
                 Fale com nosso escritório
               </WaButton>
-              <a href="#atuacao" className="btn-ghost whitespace-nowrap">Conheça a atuação</a>
+              <a href="#atuacao" className="btn-ghost whitespace-nowrap max-sm:py-3">Conheça a atuação</a>
             </motion.div>
           </div>
         </div>
