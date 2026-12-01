@@ -24,7 +24,7 @@ export default function Hero() {
           src="/images/karen-editorial.jpg"
           alt="Dra. Karen do Nascimento, advogada criminalista em Tramandaí/RS"
           className="absolute inset-0 w-full h-full object-cover"
-          style={{ objectPosition: '50% 95%' }}
+          style={{ objectPosition: '50% 112%' }}
           fetchpriority="high"
           onError={(e) => { e.target.style.display = 'none' }}
         />

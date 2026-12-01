@@ -3,7 +3,7 @@ import WaButton from './WaButton'
 
 export default function CTASection() {
   return (
-    <section id="encerramento" className="relative z-10 min-h-screen flex items-end justify-center overflow-hidden">
+    <section id="encerramento" className="relative z-10 min-h-screen flex items-center justify-center overflow-hidden">
 
       <div className="relative z-10 w-full max-w-4xl mx-auto px-6 lg:px-14 py-28 lg:py-36 text-center">
         <motion.div
