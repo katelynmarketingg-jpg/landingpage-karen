@@ -39,11 +39,11 @@ export default function App() {
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/karen-editorial.jpg"
+            src="/images/karen-encerramento.jpg"
             alt=""
             aria-hidden="true"
             className="w-full h-full object-cover"
-            style={{ objectPosition: '50% 16%' }}
+            style={{ objectPosition: '50% 20%' }}
             loading="lazy"
             onError={(e) => { e.target.style.display = 'none' }}
           />
