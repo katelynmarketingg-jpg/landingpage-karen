@@ -46,9 +46,7 @@ function FooterLogo() {
 
 export default function Footer() {
   return (
-    <footer id="contato" className="relative z-10 border-t border-white/10 overflow-hidden">
-      {/* Degradê sobre a foto contínua (vem do wrapper) */}
-      <div className="absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/82 to-ink/92" />
+    <footer id="contato" className="relative z-10 overflow-hidden">
       <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-14">
 
         <motion.div

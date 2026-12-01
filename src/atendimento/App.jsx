@@ -47,7 +47,10 @@ export default function App() {
             loading="lazy"
             onError={(e) => { e.target.style.display = 'none' }}
           />
-          <div className="absolute inset-0 bg-ink/15" />
+          {/* foto toda mais opaca (uniforme) */}
+          <div className="absolute inset-0 bg-ink/45" />
+          {/* sombra contínua crescendo para baixo (sem emenda entre bloco e rodapé) */}
+          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-ink/25 to-ink/85" />
         </div>
         <CTASection />
         <Footer />

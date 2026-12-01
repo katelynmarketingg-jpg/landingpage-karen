@@ -5,9 +5,6 @@ export default function CTASection() {
   return (
     <section id="encerramento" className="relative z-10 min-h-screen flex items-end justify-center overflow-hidden">
 
-      {/* A foto vem do wrapper (contínua com o rodapé); aqui só o degradê de leitura */}
-      <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/40 to-ink/25" />
-
       <div className="relative z-10 w-full max-w-4xl mx-auto px-6 lg:px-14 py-28 lg:py-36 text-center">
         <motion.div
           initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }}
