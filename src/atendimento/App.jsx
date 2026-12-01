@@ -41,7 +41,7 @@ export default function App() {
             alt=""
             aria-hidden="true"
             className="w-full h-full object-cover"
-            style={{ objectPosition: '50% 20%' }}
+            style={{ objectPosition: '50% 50%' }}
             loading="lazy"
             onError={(e) => { e.target.style.display = 'none' }}
           />
