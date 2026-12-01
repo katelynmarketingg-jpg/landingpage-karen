@@ -50,21 +50,32 @@ export default function Hero() {
             <motion.h1
               initial={{ opacity: 0, y: 26 }} animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.9, delay: 0.45, ease: [0.25, 0.46, 0.45, 0.94] }}
-              className="font-display text-white text-[clamp(1.6rem,2.8vw,2.5rem)] leading-[1.12] tracking-tight mb-9 max-w-[16ch] drop-shadow-[0_2px_18px_rgba(0,0,0,0.55)]"
+              className="font-display text-white text-[clamp(1.6rem,2.8vw,2.5rem)] leading-[1.12] tracking-tight mb-7 max-w-[16ch] drop-shadow-[0_2px_18px_rgba(0,0,0,0.55)]"
             >
               <span className="font-light">Quando a sua liberdade está em questão, </span>
               <span className="font-black">cada decisão importa.</span>
             </motion.h1>
 
+            {/* +20 anos de experiência */}
             <motion.div
               initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.75 }}
-              className="flex flex-col sm:flex-row gap-3"
+              transition={{ duration: 0.7, delay: 0.65 }}
+              className="flex items-center gap-3.5 mb-8"
             >
-              <WaButton message="geral" track="whatsapp_hero" variant="primary" showArrow>
+              <span className="font-display font-black text-white text-[2.1rem] leading-none drop-shadow-[0_2px_14px_rgba(0,0,0,0.6)]">+20</span>
+              <span className="w-px h-9 bg-white/25" />
+              <span className="label text-white/70 leading-snug max-w-[13ch]">anos de experiência</span>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.8 }}
+              className="flex flex-col sm:flex-row sm:flex-wrap gap-3"
+            >
+              <WaButton message="geral" track="whatsapp_hero" variant="primary" showArrow className="whitespace-nowrap">
                 Fale com nosso escritório
               </WaButton>
-              <a href="#atuacao" className="btn-ghost">Conheça a atuação</a>
+              <a href="#atuacao" className="btn-ghost whitespace-nowrap">Conheça a atuação</a>
             </motion.div>
           </div>
         </div>
@@ -78,13 +89,13 @@ export default function Hero() {
           initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-120px' }}
           transition={{ duration: 0.9, ease: [0.25, 0.46, 0.45, 0.94] }}
-          className="text-right max-w-[26ch]"
+          className="text-right max-w-[34ch]"
         >
           <p className="font-sans font-light text-white text-[clamp(1.15rem,1.9vw,1.6rem)] leading-[1.7] drop-shadow-[0_2px_14px_rgba(0,0,0,0.6)]">
             Atuação em prisões em flagrante, Lei Maria da Penha, investigações policiais e processos criminais, desde os primeiros momentos.
           </p>
           <div className="mt-9 flex justify-end">
-            <WaButton message="geral" track="whatsapp_hero_2" variant="ghost" showArrow>
+            <WaButton message="geral" track="whatsapp_hero_2" variant="ghost" showArrow className="whitespace-nowrap">
               Fale com nosso escritório
             </WaButton>
           </div>

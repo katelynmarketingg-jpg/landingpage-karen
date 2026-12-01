@@ -25,9 +25,9 @@ export default function App() {
         <Situations />
         <Assuntos />
         <MariaDaPenha />
+        <AboutKaren />
         <PracticeAreas />
         <HowItWorks />
-        <AboutKaren />
         <Team />
         <Region />
         <FAQ />
