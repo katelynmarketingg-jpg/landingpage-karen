@@ -23,8 +23,7 @@ export default function Hero() {
         <img
           src="/images/karen-editorial.jpg"
           alt="Dra. Karen do Nascimento, advogada criminalista em Tramandaí/RS"
-          className="absolute inset-0 w-full h-full object-cover"
-          style={{ objectPosition: '50% 100%', transform: 'scale(1.12)', transformOrigin: '50% 100%' }}
+          className="absolute inset-0 w-full h-full object-cover [object-position:50%_100%] origin-bottom scale-100 lg:scale-[1.12]"
           fetchpriority="high"
           onError={(e) => { e.target.style.display = 'none' }}
         />

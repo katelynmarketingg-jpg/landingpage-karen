@@ -27,7 +27,7 @@ export default function AboutKaren() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: '-60px' }}
             transition={{ duration: 1, ease: [0.25, 0.46, 0.45, 0.94] }}
-            className="relative order-2 lg:order-1"
+            className="relative order-1 lg:order-1"
           >
             <div className="relative aspect-[3/4] overflow-hidden bg-ink/5">
               <img
@@ -47,7 +47,7 @@ export default function AboutKaren() {
           </motion.div>
 
           {/* Texto */}
-          <div className="order-1 lg:order-2">
+          <div className="order-2 lg:order-2">
             <motion.div {...rev(0)} className="flex items-center gap-3 mb-8">
               <span className="w-8 h-px bg-ink/25 flex-shrink-0" />
               <span className="label text-stone">Sobre Karen</span>
