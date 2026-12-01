@@ -10,7 +10,6 @@ import Team from './Team'
 import Region from './Region'
 import FAQ from './FAQ'
 import Conteudo from './Conteudo'
-import InstagramPrint from './InstagramPrint'
 import CTASection from './CTASection'
 import Footer from './Footer'
 import WhatsAppFloat from './WhatsAppFloat'
@@ -32,7 +31,6 @@ export default function App() {
         <Region />
         <FAQ />
         <Conteudo />
-        <InstagramPrint />
       </main>
 
       {/* Foto contínua ao fundo do encerramento + rodapé */}

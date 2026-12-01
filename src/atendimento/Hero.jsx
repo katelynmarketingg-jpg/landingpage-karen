@@ -19,12 +19,12 @@ export default function Hero() {
     <section id="inicio" className="relative bg-ink">
 
       {/* ── Foto contínua ao fundo das DUAS telas (sombra contínua, sem divisão no meio) ── */}
-      <div className="absolute inset-0 -z-0">
+      <div className="absolute inset-0 -z-0 overflow-hidden">
         <img
           src="/images/karen-editorial.jpg"
           alt="Dra. Karen do Nascimento, advogada criminalista em Tramandaí/RS"
           className="absolute inset-0 w-full h-full object-cover"
-          style={{ objectPosition: '50% 100%' }}
+          style={{ objectPosition: '50% 100%', transform: 'scale(1.12)', transformOrigin: '50% 100%' }}
           fetchpriority="high"
           onError={(e) => { e.target.style.display = 'none' }}
         />
