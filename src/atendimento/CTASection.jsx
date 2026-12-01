@@ -18,7 +18,7 @@ export default function CTASection() {
         />
       </div>
       <div className="absolute inset-0 bg-ink-mid -z-10" />
-      <div className="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/80 to-ink/45" />
+      <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/45 to-ink/30" />
 
       <div className="relative z-10 w-full max-w-4xl mx-auto px-6 lg:px-14 py-28 lg:py-36 text-center">
         <motion.div
@@ -34,7 +34,7 @@ export default function CTASection() {
         <motion.h2
           initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
           transition={{ duration: 0.9, delay: 0.1, ease: [0.25, 0.46, 0.45, 0.94] }}
-          className="font-display font-black text-[clamp(1.7rem,3.6vw,2.7rem)] text-white leading-[1.12] tracking-tight mb-7 max-w-[24ch] mx-auto"
+          className="font-display font-black text-[clamp(1.7rem,3.6vw,2.7rem)] text-white leading-[1.12] tracking-tight mb-7 max-w-[24ch] mx-auto drop-shadow-[0_2px_20px_rgba(0,0,0,0.7)]"
         >
           Você não precisa enfrentar uma situação criminal sem compreender quais são os seus direitos.
         </motion.h2>
@@ -42,7 +42,7 @@ export default function CTASection() {
         <motion.p
           initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.3 }}
-          className="font-sans font-light text-white/50 text-[1rem] leading-[1.9] max-w-xl mx-auto mb-11"
+          className="font-sans font-light text-white/75 text-[1rem] leading-[1.9] max-w-xl mx-auto mb-11 drop-shadow-[0_2px_14px_rgba(0,0,0,0.8)]"
         >
           Independentemente das circunstâncias, a orientação jurídica permite compreender o que está acontecendo, avaliar as possibilidades legais e tomar decisões de maneira consciente.
         </motion.p>

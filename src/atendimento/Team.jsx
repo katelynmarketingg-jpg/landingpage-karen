@@ -16,6 +16,7 @@ const advogadas = [
     name: 'Dra. Nathália Rosa',
     role: 'Advogada Criminal',
     featured: false,
+    zoom: 1.2,
     bio: [
       'Graduada em Direito pela ULBRA Torres em 2024, constrói sua trajetória na área jurídica desde 2016, reunindo experiências em escritório de advocacia, Fórum e Defensoria Pública. Atuou por quatro anos nas áreas Criminal e da Infância e Juventude.',
       'Integra o escritório desde 2021, onde iniciou como estagiária e, após a graduação, passou a atuar como advogada ao lado da Dra. Karen, nas áreas Criminal, Cível e de Família.',
@@ -69,7 +70,7 @@ export default function Team() {
                   src={m.img}
                   alt={`${m.name} — ${m.role}`}
                   className="absolute inset-0 w-full h-full object-cover"
-                  style={{ objectPosition: '50% 20%' }}
+                  style={{ objectPosition: '50% 20%', transform: m.zoom ? `scale(${m.zoom})` : undefined, transformOrigin: '50% 22%' }}
                   loading="lazy"
                   onError={(e) => { e.target.style.display = 'none' }}
                 />
