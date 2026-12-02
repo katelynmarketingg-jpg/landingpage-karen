@@ -5,6 +5,7 @@ const advogadas = [
     img: '/images/equipe-karen.jpg',
     name: 'Dra. Karen do Nascimento',
     role: 'Fundadora · Advogada Criminal',
+    oab: 'OAB/RS 69.264',
     featured: true,
     bio: [
       'Graduada em Direito pela Universidade de Caxias do Sul (UCS), atua na advocacia criminal há mais de 20 anos, construindo uma trajetória marcada pela experiência prática, pelo comprometimento e pela defesa firme e responsável dos interesses de seus clientes.',
@@ -15,6 +16,7 @@ const advogadas = [
     img: '/images/equipe-nathalia.jpg',
     name: 'Dra. Nathália Rosa',
     role: 'Advogada Criminal',
+    oab: 'OAB/RS 136.238',
     featured: false,
     zoom: 1.2,
     bio: [
@@ -79,6 +81,7 @@ export default function Team() {
                   <span className={`block w-6 h-px mb-3 ${m.featured ? 'bg-white/60' : 'bg-white/45'}`} />
                   <p className="font-sans font-bold text-white text-[clamp(1rem,1.8vw,1.25rem)] leading-tight mb-1.5">{m.name}</p>
                   <p className="label text-white/50 text-[8px]">{m.role}</p>
+                  {m.oab && <p className="label text-white/35 text-[8px] mt-1.5">{m.oab}</p>}
                 </div>
               </div>
 
